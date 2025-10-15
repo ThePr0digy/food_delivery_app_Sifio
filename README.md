@@ -1,16 +1,37 @@
-# food_delivery_app
+# Food Delivery App
 
-A new Flutter project.
+This repository contains a Flutter application and a companion Node.js backend that powers a simple food delivery experience. The Flutter project lives in the root of the repo, while the backend service is located in [`backend/`](backend/).
 
-## Getting Started
+## Flutter app
 
-This project is a starting point for a Flutter application.
+Use the standard Flutter tooling to run the mobile application:
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+flutter pub get
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Refer to the [Flutter documentation](https://docs.flutter.dev/) for platform-specific setup instructions.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Backend API (Node.js + Nodemon)
+
+The backend is a lightweight Express server that serves restaurant and menu data and accepts simple in-memory orders. To work with it:
+
+```bash
+cd backend
+npm install
+npm run dev
+```
+
+The development server runs on [http://localhost:5000](http://localhost:5000) and supports hot reloading through Nodemon. See [`backend/README.md`](backend/README.md) for the full list of endpoints and configuration options.
+
+## Folder structure
+
+```
+backend/   # Node.js API service
+lib/       # Flutter application source code
+web/       # Flutter web support files
+...
+```
+
+Feel free to customize or expand either side of the stack to meet your project requirements.
